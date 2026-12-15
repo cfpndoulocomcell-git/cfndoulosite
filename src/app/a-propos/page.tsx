@@ -55,7 +55,7 @@ export default function AboutPage() {
             <div className="h-48 sm:h-64 md:h-80 rounded-2xl overflow-hidden shadow-md border-2 sm:border-4 border-white">
               <img
                 alt="Apprenants en atelier pratique au CFP Ndoulo"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-[50%_22%]"
                 src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793362775/kjkhjk.jpg"
               />
             </div>
@@ -69,7 +69,7 @@ export default function AboutPage() {
             <div className="w-full lg:w-1/2 space-y-3 sm:space-y-4">
               <div className="h-44 sm:h-56 rounded-2xl overflow-hidden shadow-md border border-[#E6D8CA]">
                 <img
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[50%_28%]"
                   alt="Atelier Restauration du CFP Ndoulo"
                   src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793366163/Restau.jpg"
                 />
@@ -77,14 +77,14 @@ export default function AboutPage() {
               <div className="grid grid-cols-2 gap-3 sm:gap-4">
                 <div className="h-28 sm:h-36 rounded-xl overflow-hidden shadow-sm border border-[#E6D8CA]">
                   <img
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-[50%_26%]"
                     alt="Atelier Électricité CFP Ndoulo"
                     src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793366164/Elect.jpg"
                   />
                 </div>
                 <div className="h-28 sm:h-36 rounded-xl overflow-hidden shadow-sm border border-[#E6D8CA]">
                   <img
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-[50%_38%]"
                     alt="Ferme d'application Agri-Élevage CFP Ndoulo"
                     src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793366162/AGri_2.jpg"
                   />
@@ -96,7 +96,7 @@ export default function AboutPage() {
             <div className="w-full lg:w-1/2 space-y-5">
               <div className="text-center lg:text-left">
                 <span className="text-xs font-bold text-[#63240D] uppercase tracking-wider block mb-1">
-                  Bloc 1 — Identité institutionnelle
+                  Identité institutionnelle
                 </span>
                 <h2 className="font-display-lg text-2xl sm:text-3xl font-extrabold text-[#2C1D18]">
                   Un centre public ancré au cœur de Ndoulo
@@ -146,7 +146,7 @@ export default function AboutPage() {
           <div className="max-w-[1280px] mx-auto px-4 sm:px-6">
             <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-12 space-y-2">
               <span className="text-[11px] sm:text-xs font-bold text-[#63240D] uppercase tracking-wider block">
-                Bloc 2 — Notre promesse
+                Notre promesse
               </span>
               <h2 className="font-display-lg text-2xl sm:text-3xl font-extrabold text-[#2C1D18]">
                 Votre parcours en 3 étapes
@@ -198,7 +198,7 @@ export default function AboutPage() {
         <section id="partenaires" className="max-w-[1280px] mx-auto px-4 sm:px-6 py-10 sm:py-16">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-12 space-y-2">
             <span className="text-[11px] sm:text-xs font-bold text-[#63240D] uppercase tracking-wider block">
-              Bloc 3 — Réseau &amp; Appuis
+              Réseau &amp; Appuis
             </span>
             <h2 className="font-display-lg text-2xl sm:text-3xl font-extrabold text-[#2C1D18]">
               Nos Partenaires Techniques &amp; Financiers

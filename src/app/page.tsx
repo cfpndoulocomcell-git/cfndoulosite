@@ -83,7 +83,7 @@ export default function Home() {
               <div className="absolute top-0 left-[22%] w-[52%] h-[68%] rounded-[1.5rem] sm:rounded-[2.2rem] overflow-hidden shadow-xl border-[3px] sm:border-4 border-white z-20 group transition-all duration-500 ease-out hover:scale-105 hover:-translate-y-2 hover:z-50 hover:shadow-2xl hover:rotate-1 cursor-pointer">
                 <img
                   alt="Restauration — élèves en atelier culinaire CFP Ndoulo"
-                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-cover object-[50%_28%] transition-transform duration-700 group-hover:scale-110"
                   src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793366163/Restau.jpg"
                 />
               </div>
@@ -97,7 +97,7 @@ export default function Home() {
               <div className="absolute top-8 sm:top-12 right-0 w-[50%] h-[72%] rounded-[1.5rem] sm:rounded-[2.2rem] overflow-hidden shadow-xl border-[3px] sm:border-4 border-white z-10 group transition-all duration-500 ease-out hover:scale-105 hover:-translate-y-2 hover:z-50 hover:shadow-2xl hover:-rotate-1 cursor-pointer">
                 <img
                   alt="Agri-Élevage — apprenant en activité au CFP Ndoulo"
-                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-cover object-[50%_35%] transition-transform duration-700 group-hover:scale-110"
                   src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793366162/AGri_2.jpg"
                 />
               </div>
@@ -118,7 +118,7 @@ export default function Home() {
               <div className="absolute bottom-0 left-0 w-[58%] h-[56%] rounded-[1.5rem] sm:rounded-[2.2rem] overflow-hidden shadow-2xl border-[3px] sm:border-4 border-white z-30 group transition-all duration-500 ease-out hover:scale-105 hover:-translate-y-2 hover:z-50 hover:shadow-2xl hover:rotate-1 cursor-pointer">
                 <img
                   alt="Électricité — travaux d'installation CFP Ndoulo"
-                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-cover object-[50%_26%] transition-transform duration-700 group-hover:scale-110"
                   src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793366164/Elect.jpg"
                 />
               </div>
@@ -293,7 +293,7 @@ export default function Home() {
                 <div className="h-44 sm:h-48 relative overflow-hidden">
                   <img
                     alt="Réalisation de blouses scolaires — Couture CFP Ndoulo"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover object-[50%_22%] group-hover:scale-105 transition-transform duration-500"
                     src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793364559/WhatsApp_Image_2026-10-30_at_12.45.25_10.jpg"
                   />
                   <span className="absolute top-3 left-3 bg-[#63240D] text-white text-[11px] font-bold px-3 py-1 rounded-md">
@@ -315,7 +315,7 @@ export default function Home() {
                 <div className="h-44 sm:h-48 relative overflow-hidden">
                   <img
                     alt="Soins capillaires et tresses — Coiffure CFP Ndoulo"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover object-[50%_22%] group-hover:scale-105 transition-transform duration-500"
                     src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793364558/WhatsApp_Image_2026-10-30_at_12.45.25_9.jpg"
                   />
                   <span className="absolute top-3 left-3 bg-[#63240D] text-white text-[11px] font-bold px-3 py-1 rounded-md">
@@ -337,7 +337,7 @@ export default function Home() {
                 <div className="h-44 sm:h-48 relative overflow-hidden">
                   <img
                     alt="Cuisine et arts culinaires — Restauration CFP Ndoulo"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover object-[50%_22%] group-hover:scale-105 transition-transform duration-500"
                     src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793364570/WhatsApp_Image_2026-10-30_at_12.45.25_21.jpg"
                   />
                   <span className="absolute top-3 left-3 bg-[#63240D] text-white text-[11px] font-bold px-3 py-1 rounded-md">
@@ -376,7 +376,7 @@ export default function Home() {
               <div className="w-full max-w-sm sm:max-w-md h-[280px] sm:h-[340px] md:h-[400px] rounded-t-full rounded-b-2xl overflow-hidden shadow-lg border border-[#E6D8CA]">
                 <img
                   alt="Apprenants CFP Ndoulo en atelier pratique"
-                  className="w-full h-full object-cover object-center"
+                  className="w-full h-full object-cover object-[50%_22%]"
                   src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793362775/kjkhjk.jpg"
                 />
               </div>

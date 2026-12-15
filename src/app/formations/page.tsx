@@ -50,7 +50,7 @@ export default function FormationsPage() {
             <div className="h-48 sm:h-64 md:h-80 rounded-2xl overflow-hidden shadow-md border-2 sm:border-4 border-white">
               <img
                 alt="Formations professionnelles CFP Ndoulo"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-[50%_22%]"
                 src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793364571/WhatsApp_Image_2026-10-30_at_12.45.25_20.jpg"
               />
             </div>
@@ -62,7 +62,7 @@ export default function FormationsPage() {
           <div className="mb-8 sm:mb-10 flex flex-col md:flex-row md:items-end justify-between gap-3 md:gap-4 text-center md:text-left">
             <div>
               <span className="text-xs font-bold text-[#63240D] uppercase tracking-wider block mb-1">
-                Bloc 1 — Offre de formation ouverte
+                Offre de formation ouverte
               </span>
               <h2 className="font-display-lg text-2xl sm:text-3xl font-extrabold text-[#2C1D18]">
                 Les 5 filières actives
@@ -85,7 +85,7 @@ export default function FormationsPage() {
                   {item.id === "couture" && <span id="habillement" className="sr-only" />}
                   <img
                     alt={item.officialLabel}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-[50%_22%]"
                     src={item.img}
                   />
                   <div className="absolute top-3.5 left-3.5 flex items-center gap-2">
@@ -210,13 +210,13 @@ export default function FormationsPage() {
             <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10 space-y-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-[#D5C9C1] text-[#592500] text-[11px] font-bold uppercase tracking-wider">
                 <span className="material-symbols-outlined text-[15px]">upcoming</span>
-                <span>Bloc 2 — Formations en perspective</span>
+                <span>Formations en perspective</span>
               </span>
               <h2 className="font-display-lg text-2xl sm:text-3xl font-extrabold text-[#2C1D18]">
-                6 nouvelles filières à venir
+                6 filières à venir
               </h2>
               <p className="text-sm text-[#6B5E57] leading-relaxed">
-                Dans le cadre du développement de notre carte de formation, ces 6 spécialités seront prochainement ouvertes. Manifestez votre intérêt dès maintenant pour être informé en priorité de l&apos;ouverture des inscriptions.
+                Dans le cadre du développement de notre carte de formation, ces 6 filières sont en perspectives selon la demande. Manifestez votre intérêt dès maintenant pour être informé en priorité de l&apos;ouverture des inscriptions.
               </p>
             </div>
 

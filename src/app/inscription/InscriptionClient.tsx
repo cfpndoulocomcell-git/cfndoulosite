@@ -119,7 +119,7 @@ export default function InscriptionClient({
                 </div>
                 <div>
                   <span className="text-[10px] font-bold uppercase tracking-wider text-[#8B4513] block">
-                    Bloc 1 — Dossier physique
+                    Dossier physique
                   </span>
                   <h2 className="text-base font-extrabold text-[#2C1D18]">
                     Pièces à fournir
@@ -181,7 +181,7 @@ export default function InscriptionClient({
                 </div>
                 <div>
                   <span className="text-[10px] font-bold uppercase tracking-wider text-[#8B4513] block">
-                    Bloc 2 — Tarifs officiels
+                    Tarifs officiels
                   </span>
                   <h2 className="text-base font-extrabold text-[#2C1D18]">
                     Coûts de scolarité
@@ -227,7 +227,7 @@ export default function InscriptionClient({
                 </div>
                 <div>
                   <span className="text-[10px] font-bold uppercase tracking-wider text-[#8B4513] block">
-                    Bloc 3 — Dates clés
+                    Dates clés
                   </span>
                   <h2 className="text-base font-extrabold text-[#2C1D18]">
                     Calendrier académique
@@ -274,7 +274,7 @@ export default function InscriptionClient({
             <img
               src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793366164/Elect.jpg"
               alt="Atelier professionnel CFP Ndoulo"
-              className="absolute inset-0 w-full h-full object-cover object-center"
+              className="absolute inset-0 w-full h-full object-cover object-[50%_26%]"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#4A1F0D] via-[#63240D]/75 to-[#63240D]/20 mix-blend-multiply" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#3E1A0C] via-transparent to-transparent opacity-90" />
@@ -287,7 +287,7 @@ export default function InscriptionClient({
               </div>
               <div>
                 <span className="text-[10px] font-bold uppercase tracking-wider text-white/80 block mb-1">
-                  Bloc 4 — Pré-inscription en ligne
+                  Pré-inscription en ligne
                 </span>
                 <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight leading-snug">
                   Un pas vers votre avenir

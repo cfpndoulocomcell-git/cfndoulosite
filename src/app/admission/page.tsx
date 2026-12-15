@@ -53,7 +53,7 @@ export default function AdmissionPage() {
               <img
                 src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793364571/WhatsApp_Image_2026-10-30_at_12.45.25_20.jpg"
                 alt="Formateurs et apprenants au CFP Ndoulo"
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-cover object-[50%_22%]"
               />
             </div>
           </div>
@@ -63,7 +63,7 @@ export default function AdmissionPage() {
         <section className="max-w-[1280px] mx-auto px-4 sm:px-6 py-8 sm:py-12">
           <div className="text-center mb-8 sm:mb-10 space-y-2">
             <span className="text-[11px] sm:text-xs font-bold text-[#63240D] uppercase tracking-wider block">
-              Bloc 1 — Critères pédagogiques
+              Critères pédagogiques
             </span>
             <h2 className="font-display-lg text-xl sm:text-2xl md:text-3xl font-extrabold text-[#2C1D18] tracking-tight">
               Conditions d&apos;accès par diplôme
@@ -105,6 +105,9 @@ export default function AdmissionPage() {
                 <span className="px-2.5 py-1 rounded-full bg-[#FAF5F0] border border-[#E8DFD9] text-[11px] font-semibold text-[#592500]">
                   Électricité (CAP / BEP)
                 </span>
+                <span className="px-2.5 py-1 rounded-full bg-[#FAF5F0] border border-[#E8DFD9] text-[11px] font-semibold text-[#592500]">
+                  Agri-Élevage (CAP)
+                </span>
               </div>
             </div>
 
@@ -137,7 +140,7 @@ export default function AdmissionPage() {
                   Habillement (Attesté)
                 </span>
                 <span className="px-2.5 py-1 rounded-full bg-white border border-[#E8DFD9] text-[11px] font-semibold text-[#592500]">
-                  Agri-Élevage (Qualifiant)
+                  Agri-Élevage (Attesté)
                 </span>
               </div>
             </div>
@@ -151,7 +154,7 @@ export default function AdmissionPage() {
               <div className="lg:col-span-8 space-y-3">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 border border-white/20 text-white text-[11px] font-bold uppercase tracking-wider">
                   <span className="material-symbols-outlined text-[15px]">account_balance_wallet</span>
-                  <span>Bloc 2 — Financements et Bourses</span>
+                  <span>Financements et Bourses</span>
                 </span>
                 <h2 className="font-display-lg text-xl sm:text-2xl md:text-3xl font-extrabold">
                   Des solutions de prise en charge avec le 3FPT et nos partenaires

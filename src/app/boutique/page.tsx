@@ -14,6 +14,7 @@ interface BoutiqueService {
   desc: string;
   tarifLabel: string;
   img: string;
+  imgPosition?: string;
 }
 
 const servicesList: BoutiqueService[] = [
@@ -52,6 +53,7 @@ const servicesList: BoutiqueService[] = [
     desc: "Câblage résidentiel, pose de tableaux de distribution, maintenance d'équipements et diagnostic électrique encadrés par nos formateurs.",
     tarifLabel: "Devis technique gratuit",
     img: "https://res.cloudinary.com/rxgwklvv/image/upload/v1793366164/Elect.jpg",
+    imgPosition: "object-[50%_26%]",
   },
   {
     id: 5,
@@ -61,6 +63,7 @@ const servicesList: BoutiqueService[] = [
     desc: "Légumes maraîchers de saison et produits d'élevage issus directement des parcelles et unités pédagogiques du CFP Ndoulo.",
     tarifLabel: "Selon disponibilité saisonnière",
     img: "https://res.cloudinary.com/rxgwklvv/image/upload/v1793366162/AGri_2.jpg",
+    imgPosition: "object-[50%_38%]",
   },
 ];
 
@@ -121,7 +124,7 @@ export default function BoutiquePage() {
             <div className="h-48 sm:h-64 md:h-72 rounded-2xl overflow-hidden shadow-md border-2 sm:border-4 border-white">
               <img
                 alt="Confection et réalisations des apprenants CFP Ndoulo"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-[50%_22%]"
                 src="https://res.cloudinary.com/rxgwklvv/image/upload/v1793364564/WhatsApp_Image_2026-10-30_at_12.45.25_11.jpg"
               />
             </div>
@@ -139,7 +142,7 @@ export default function BoutiquePage() {
                 <div>
                   <div className="h-44 sm:h-52 relative overflow-hidden bg-[#FAF5F0]">
                     <img
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className={`w-full h-full object-cover ${item.imgPosition ?? "object-[50%_22%]"} group-hover:scale-105 transition-transform duration-500`}
                       alt={item.name}
                       src={item.img}
                     />
@@ -148,11 +151,11 @@ export default function BoutiquePage() {
                     </div>
                   </div>
 
-                  <div className="p-4 sm:p-6 text-center sm:text-left">
-                    <h2 className="font-headline-sm text-lg font-bold text-[#2C1D18] mb-2 md:min-h-[3.25rem]">
+                  <div className="p-5 sm:p-6 text-center">
+                    <h2 className="font-headline-sm text-lg font-bold text-[#2C1D18] mb-2.5 md:min-h-[3.25rem] flex items-center justify-center text-balance leading-snug">
                       {item.name}
                     </h2>
-                    <p className="text-[13px] sm:text-sm text-[#6B5E57] leading-relaxed text-justify-pro">
+                    <p className="text-[13px] sm:text-sm text-[#6B5E57] leading-relaxed text-justify [text-align-last:center] hyphens-auto text-pretty">
                       {item.desc}
                     </p>
                   </div>

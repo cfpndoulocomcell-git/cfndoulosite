@@ -313,7 +313,7 @@ export default function GaleriePage() {
                   src={activeItem.img}
                   alt={activeItem.title}
                   onClick={() => setLightboxIndex(safeIndex)}
-                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02] cursor-zoom-in"
+                  className="w-full h-full object-cover object-[50%_22%] transition-transform duration-500 group-hover:scale-[1.02] cursor-zoom-in"
                 />
 
                 {/* Dégradé de lisibilité en haut et en bas */}
@@ -433,7 +433,7 @@ export default function GaleriePage() {
                           src={item.img}
                           alt={item.title}
                           loading="lazy"
-                          className="w-full h-full object-cover"
+                          className="w-full h-full object-cover object-[50%_22%]"
                         />
                       </button>
                     );
@@ -491,7 +491,7 @@ export default function GaleriePage() {
                           src={album.cover.img}
                           alt={album.label}
                           loading="lazy"
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          className="w-full h-full object-cover object-[50%_22%] group-hover:scale-105 transition-transform duration-500"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
 

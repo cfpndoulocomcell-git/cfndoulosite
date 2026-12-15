@@ -105,7 +105,7 @@ export const ACTIVE_FILIERES: ActiveFiliere[] = [
       "Certificat d'Aptitude Professionnelle (CAP)",
       "Filière Attestée (Attestation de Fin de Formation)",
     ],
-    duration: "CAP : 3 ans • Attesté : 12 mois",
+    duration: "CAP : 3 ans • Attesté : 3 ans",
     accessLevel: "CAP : Niveau min. 4ème • Attesté : Sans barrière de diplôme",
     modules: [
       "Soins capillaires, diagnostic & hygiène du cuir chevelu",
@@ -135,7 +135,7 @@ export const ACTIVE_FILIERES: ActiveFiliere[] = [
       "Certificat d'Aptitude Professionnelle (CAP)",
       "Filière Attestée (Attestation de Fin de Formation)",
     ],
-    duration: "CAP : 3 ans • Attesté : 12 mois",
+    duration: "CAP : 3 ans • Attesté : 3 ans",
     accessLevel: "CAP : Niveau min. 4ème • Attesté : Sans barrière de diplôme",
     modules: [
       "Techniques culinaires sénégalaises et internationales",
@@ -165,7 +165,7 @@ export const ACTIVE_FILIERES: ActiveFiliere[] = [
       "Certificat d'Aptitude Professionnelle (CAP)",
       "Filière Attestée (Attestation de Fin de Formation)",
     ],
-    duration: "CAP : 3 ans • Attesté : 12 mois",
+    duration: "CAP : 3 ans • Attesté : 3 ans",
     accessLevel: "CAP : Niveau min. 4ème • Attesté : Sans barrière de diplôme",
     modules: [
       "Prise de mesures, coupe à plat et patronage",
@@ -186,16 +186,17 @@ export const ACTIVE_FILIERES: ActiveFiliere[] = [
     anchorId: "agri-elevage",
     name: "Agri-Élevage",
     officialLabel: "Agri-Élevage",
-    diplomaBadge: "Formation qualifiante",
+    diplomaBadge: "CAP • Attesté",
     shortDesc: "Techniques agricoles et élevage moderne.",
     category: "Agropastoral & Ferme d'application",
     icon: "agriculture",
     img: "https://res.cloudinary.com/rxgwklvv/image/upload/v1793367320/ADRI_3.jpg",
     degrees: [
-      "Formation qualifiante (Attestation de qualification professionnelle)",
+      "Certificat d'Aptitude Professionnelle (CAP)",
+      "Filière Attestée (Attestation de Fin de Formation)",
     ],
-    duration: "6 à 12 mois (pratique intensive en ferme d'application)",
-    accessLevel: "Accessible sans barrière de diplôme — Ouvert aux jeunes et adultes",
+    duration: "CAP : 3 ans • Attesté : 3 ans (pratique sur terrain)",
+    accessLevel: "CAP : Niveau min. 4ème • Attesté : Sans barrière de diplôme",
     modules: [
       "Maraîchage biologique, pépinière et conduite des cultures",
       "Irrigation goutte-à-goutte et gestion durable des sols",
