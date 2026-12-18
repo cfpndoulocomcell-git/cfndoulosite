@@ -13,7 +13,7 @@ const TICKER_PARTNERS: TickerPartner[] = [
   { name: "FIT Sénégal" },
   { name: "LuxDev" },
   { name: "Mairie de Ndoulo" },
-  { name: "Chambre des Métiers" },
+  { name: "Chambres consulaires" },
   { name: "Lycée de Ndoulo" },
   { name: "Brigade de Gendarmerie Ndoulo" },
 ];

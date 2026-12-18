@@ -64,8 +64,8 @@ export const OFFICIAL_PARTNERS: PartnerItem[] = [
     icon: "location_city",
   },
   {
-    name: "Chambre des Métiers",
-    fullName: "Chambre des Métiers de Diourbel",
+    name: "Chambres consulaires",
+    fullName: "Chambres consulaires de Diourbel",
     role: "Artisanat & Apprentissage",
     description: "Liaison avec les maîtres-artisans, stages pratiques et qualification.",
     icon: "engineering",
