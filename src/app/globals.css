@@ -185,6 +185,107 @@
   }
 }
 
+/* Left-to-right write reveal with trailing glow (employabilité <-> métier) */
+@keyframes wordWrite {
+  0% {
+    opacity: 0;
+    clip-path: inset(-0.2em 100% -0.2em 0);
+  }
+  2% {
+    opacity: 1;
+    clip-path: inset(-0.2em 100% -0.2em 0);
+  }
+  22%, 44% {
+    opacity: 1;
+    clip-path: inset(-0.2em 0% -0.2em 0);
+  }
+  49%, 100% {
+    opacity: 0;
+    clip-path: inset(-0.2em 0% -0.2em 0);
+  }
+}
+
+@keyframes wordGlow {
+  0% {
+    opacity: 0;
+    left: 0%;
+  }
+  2% {
+    opacity: 0.95;
+    left: 0%;
+  }
+  22% {
+    opacity: 0.95;
+    left: 100%;
+  }
+  27%, 100% {
+    opacity: 0;
+    left: 100%;
+  }
+}
+
+.word-write-item {
+  position: relative;
+  display: inline-block;
+}
+
+.word-write-item::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  width: 0.2em;
+  height: 1.05em;
+  border-radius: 9999px;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(
+    180deg,
+    rgba(249, 159, 122, 0.2) 0%,
+    rgba(255, 224, 204, 0.95) 50%,
+    rgba(249, 159, 122, 0.2) 100%
+  );
+  box-shadow: 0 0 14px 4px rgba(249, 159, 122, 0.75), 0 0 4px 1px rgba(255, 248, 245, 0.9);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.animate-word-swap {
+  display: inline-block;
+  animation: wordWrite 7s cubic-bezier(0.25, 0.1, 0.25, 1) infinite;
+  will-change: clip-path, opacity;
+}
+
+.word-write-item-a::after {
+  animation: wordGlow 7s cubic-bezier(0.25, 0.1, 0.25, 1) infinite;
+}
+
+.animate-word-swap-alt {
+  display: inline-block;
+  animation: wordWrite 7s cubic-bezier(0.25, 0.1, 0.25, 1) -3.5s infinite;
+  will-change: clip-path, opacity;
+}
+
+.word-write-item-b::after {
+  animation: wordGlow 7s cubic-bezier(0.25, 0.1, 0.25, 1) -3.5s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-word-swap {
+    animation: none !important;
+    opacity: 1 !important;
+    clip-path: none !important;
+  }
+  .animate-word-swap-alt {
+    animation: none !important;
+    opacity: 0 !important;
+    clip-path: none !important;
+  }
+  .word-write-item::after {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}
+
 /* Scrollbar hiding utilities */
 .no-scrollbar::-webkit-scrollbar,
 .scrollbar-none::-webkit-scrollbar {

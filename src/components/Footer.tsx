@@ -38,6 +38,21 @@ export default function Footer() {
             </strong>
             .
           </p>
+          <a
+            href={SITE_INFO.mefptPortalUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ouvrir le portail Smart E-Jokkoo du MEFPT (nouvel onglet)"
+            className="inline-flex items-center gap-2 px-3.5 py-2 bg-white border border-[#E6D8CA] rounded-full text-xs font-semibold text-[#592500] hover:border-[#63240D] hover:bg-[#FBF2ED] transition-all shadow-2xs min-touch-target"
+          >
+            <span className="material-symbols-outlined text-[16px] text-[#63240D] shrink-0">
+              hub
+            </span>
+            <span>Portail {SITE_INFO.mefptPortalName} (MEFPT)</span>
+            <span className="material-symbols-outlined text-[14px] text-[#6B5E57] shrink-0">
+              open_in_new
+            </span>
+          </a>
         </div>
 
         {/* 2. Navigation Quick Links */}

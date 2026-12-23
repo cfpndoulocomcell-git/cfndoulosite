@@ -116,6 +116,16 @@ export default function AboutPage() {
                   <p className="text-xs sm:text-sm font-bold text-[#2C1D18]">
                     Établissement Public — MEFPT
                   </p>
+                  <a
+                    href={SITE_INFO.mefptPortalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Ouvrir le portail Smart E-Jokkoo du MEFPT (nouvel onglet)"
+                    className="inline-flex items-center gap-1 pt-0.5 text-[11px] font-semibold text-[#63240D] hover:underline"
+                  >
+                    <span>Portail {SITE_INFO.mefptPortalName}</span>
+                    <span className="material-symbols-outlined text-[13px]">open_in_new</span>
+                  </a>
                 </div>
                 <div className="bg-white border border-[#E8DFD9] rounded-2xl p-4 space-y-1">
                   <span className="text-[10px] font-bold uppercase tracking-wider text-[#8B4513]">

@@ -11,6 +11,7 @@ const TICKER_PARTNERS: TickerPartner[] = [
   { name: "3FPT" },
   { name: "ONFP" },
   { name: "FIT Sénégal" },
+  { name: "PF2E" },
   { name: "LuxDev" },
   { name: "Mairie de Ndoulo" },
   { name: "Chambres consulaires" },

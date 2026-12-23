@@ -22,33 +22,46 @@ export default function Home() {
               <span>Établissement public • Tutelle {SITE_INFO.ministryShort}</span>
             </div>
 
-            <h1 className="font-display-lg text-[34px] sm:text-4xl md:text-5xl lg:text-6xl text-[#2C1D18] leading-[1.12] font-extrabold tracking-tight">
-              Une nouvelle façon{" "}
-              <span className="inline sm:block">D&apos;apprendre &amp; de{" "}</span>
-              <span className="text-[#63240D]">Maîtriser un métier</span>
+            <h1 className="font-display-lg text-[26px] sm:text-4xl md:text-[38px] lg:text-[46px] xl:text-[51px] text-[#2C1D18] leading-[1.12] font-extrabold tracking-tight w-full max-w-md md:max-w-[540px] text-center md:text-left">
+              <span className="block">CFP de Ndoulo : votre</span>
+              <span className="block">Hub d&apos;Excellence où la</span>
+              <span className="text-[#63240D] block">
+                Formation devient{" "}
+                <span className="grid w-full md:inline-grid md:w-auto align-baseline py-[0.08em] -my-[0.08em]">
+                  <span className="col-start-1 row-start-1 justify-self-center md:justify-self-start word-write-item word-write-item-a">
+                    <span className="animate-word-swap">employabilité</span>
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    className="col-start-1 row-start-1 justify-self-center md:justify-self-start word-write-item word-write-item-b"
+                  >
+                    <span className="animate-word-swap-alt">métier</span>
+                  </span>
+                </span>
+              </span>
             </h1>
 
-            <p className="font-body-lg text-[13.5px] sm:text-base md:text-lg text-[#6B5E57] max-w-lg leading-relaxed text-center md:text-left md:text-justify-pro">
+            <p className="font-body-lg text-[13.5px] sm:text-base md:text-lg text-[#6B5E57] w-full max-w-md md:max-w-[540px] leading-relaxed text-justify-pro">
               Établissement public de référence créé en 2011 sous la tutelle du MEFPT. Formez-vous aux métiers porteurs avec du matériel de pointe et des formateurs qualifiés.
             </p>
 
-            <div className="grid grid-cols-2 sm:flex sm:flex-row gap-2.5 sm:gap-4 pt-1 sm:pt-2 w-full max-w-md sm:max-w-none mx-auto md:mx-0 justify-center md:justify-start">
+            <div className="grid grid-cols-2 gap-2.5 sm:gap-4 pt-1 sm:pt-2 w-full max-w-md md:max-w-[540px]">
               <Link
                 href="/inscription"
-                className="bg-[#63240D] text-white font-label-md text-xs sm:text-sm px-3 sm:px-8 py-3 sm:py-3.5 rounded-full hover:bg-[#4E1C0A] transition-all shadow-md font-semibold text-center min-touch-target flex items-center justify-center whitespace-nowrap"
+                className="bg-[#63240D] text-white font-label-md text-xs sm:text-sm px-3 sm:px-6 py-3 sm:py-3.5 rounded-full hover:bg-[#4E1C0A] transition-all shadow-md font-semibold text-center min-touch-target flex items-center justify-center whitespace-nowrap"
               >
                 S&apos;inscrire maintenant
               </Link>
               <Link
                 href="/formations"
-                className="bg-[#F8F3EE] border border-[#D5C6B7] text-[#2C1D18] font-label-md text-xs sm:text-sm px-3 sm:px-8 py-3 sm:py-3.5 rounded-full hover:bg-[#F3E8DC] transition-colors font-semibold text-center min-touch-target flex items-center justify-center whitespace-nowrap"
+                className="bg-[#F8F3EE] border border-[#D5C6B7] text-[#2C1D18] font-label-md text-xs sm:text-sm px-3 sm:px-6 py-3 sm:py-3.5 rounded-full hover:bg-[#F3E8DC] transition-colors font-semibold text-center min-touch-target flex items-center justify-center whitespace-nowrap"
               >
                 Découvrir nos filières
               </Link>
             </div>
 
             {/* Key institutional highlights row below CTA */}
-            <div className="grid grid-cols-3 divide-x divide-[#E6D8CA] pt-6 sm:pt-8 mt-1 sm:mt-3 border-t border-[#EAE0D5] w-full max-w-lg mx-auto md:mx-0 text-center md:text-left">
+            <div className="grid grid-cols-3 divide-x divide-[#E6D8CA] pt-6 sm:pt-8 mt-1 sm:mt-3 border-t border-[#EAE0D5] w-full max-w-md md:max-w-[540px] text-center md:text-left">
               <div className="px-2 sm:px-4 first:pl-0">
                 <span className="font-display-lg text-lg sm:text-xl md:text-2xl font-bold text-[#2C1D18] block">
                   <AnimatedCounter target={2011} duration={1300} />
@@ -140,6 +153,35 @@ export default function Home() {
             </p>
           </div>
           <PartnersTicker />
+        </section>
+
+        {/* 2b. Portail numérique du MEFPT — Smart E-Jokkoo */}
+        <section className="max-w-[1280px] mx-auto px-4 sm:px-6 pt-5 sm:pt-6">
+          <div className="bg-[#FBF2ED] border border-[#E8DFD9] rounded-2xl px-4 sm:px-5 py-3 flex flex-col sm:flex-row items-center justify-between gap-2.5 text-center sm:text-left">
+            <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[#2C1D18]">
+              <span className="material-symbols-outlined text-[#8B4513] text-lg shrink-0">
+                hub
+              </span>
+              <p>
+                <strong className="font-bold text-[#592500]">
+                  {SITE_INFO.mefptPortalName} ({SITE_INFO.ministryShort}) :
+                </strong>{" "}
+                <span className="text-[#6B5E57]">
+                  vous ne trouvez pas votre métier ? Trouvez-le sur le portail officiel.
+                </span>
+              </p>
+            </div>
+            <a
+              href={SITE_INFO.mefptPortalUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Accéder au portail Smart E-Jokkoo du MEFPT (nouvel onglet)"
+              className="bg-white border border-[#D5C9C1] text-[#592500] hover:border-[#63240D] hover:bg-[#F3E8DC] px-4 py-1.5 rounded-full text-xs font-semibold transition-colors whitespace-nowrap inline-flex items-center gap-1.5 shrink-0"
+            >
+              <span>Accéder au portail</span>
+              <span className="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
         </section>
 
         {/* 3. Bandeau Chiffres Clés */}

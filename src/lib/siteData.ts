@@ -15,6 +15,8 @@ export const SITE_INFO = {
   tiktokUrl: "https://www.tiktok.com/@cfp_ndoulo?_r=1&_t=ZS-9C7e0CRWQEO",
   email: "cfpndoulo@gmail.com",
   emailHref: "mailto:cfpndoulo@gmail.com",
+  mefptPortalUrl: "https://smart-ejokkoo.sec.gouv.sn/portail/",
+  mefptPortalName: "Smart E-Jokkoo",
   pdfFichePath: "/docs/fiche-renseignements-cfp-ndoulo.pdf",
   copyrightYear: "2026",
 } as const;
@@ -48,6 +50,13 @@ export const OFFICIAL_PARTNERS: PartnerItem[] = [
     role: "Insertion Professionnelle",
     description: "Accompagnement vers l'emploi salarié et l'entrepreneuriat des jeunes.",
     icon: "trending_up",
+  },
+  {
+    name: "PF2E",
+    fullName: "Programme de Formation École-Entreprise",
+    role: "Formation Duale",
+    description: "Apprentissage de type dual associant formation en centre et immersion en entreprise.",
+    icon: "business_center",
   },
   {
     name: "LuxDev",
